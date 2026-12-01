@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Silvio Bernardino · UX Designer e Pesquisador</title>
+<meta name="description" content="Portfólio de Silvio Bernardino: pesquisa de UX, usabilidade, acessibilidade e produtos digitais.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1b1a17; --muted:#5c5850; --paper:#f6f2ea; --card:#fffdf8;
+    --line:#e2dbcd; --accent:#1f4fd1; --accent2:#e9b31c;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.65 Inter,system-ui,sans-serif}
+  a{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent2);outline-offset:3px}
+  .skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:10}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  header.top{position:sticky;top:0;background:rgba(246,242,234,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:5}
+  header.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+  .logo{font-family:Fraunces,serif;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--ink)}
+  nav a{margin-left:20px;text-decoration:none;color:var(--muted);font-weight:500;font-size:.95rem}
+  nav a:hover{color:var(--ink)}
+  .hero{padding-top:88px;padding-bottom:64px}
+  .eyebrow{font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+  h1{font-family:Fraunces,serif;font-size:clamp(2.3rem,5.5vw,3.8rem);line-height:1.08;margin:.4em 0 .5em;max-width:16ch}
+  h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--accent2) 62%)}
+  .lead{font-size:1.2rem;max-width:60ch;color:#36332d}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding:0;list-style:none}
+  .chips li{border:1px solid var(--line);background:var(--card);border-radius:99px;padding:5px 14px;font-size:.88rem}
+  section{padding:56px 0;border-top:1px solid var(--line)}
+  h2{font-family:Fraunces,serif;font-size:2rem;margin:0 0 8px}
+  .sub{color:var(--muted);margin:0 0 32px}
+  .case{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:32px;margin-bottom:24px}
+  .case header{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;align-items:baseline}
+  .case h3{font-family:Fraunces,serif;font-size:1.55rem;margin:0}
+  .tag{font-size:.78rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .case .meta{color:var(--muted);font-size:.92rem;margin:4px 0 18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px 28px}
+  .grid h4{font-size:.8rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin:0 0 4px}
+  .grid p,.grid ul{margin:0;font-size:.97rem}
+  .grid ul{padding-left:18px}
+  .methods{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px;padding:0;list-style:none}
+  .methods li{background:#eaf0ff;color:#173a9c;border-radius:6px;padding:2px 10px;font-size:.82rem;font-weight:500}
+  .links{margin-top:16px;font-weight:600;font-size:.95rem}
+  .skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+  .skill{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+  .skill h3{margin:0 0 6px;font-size:1.05rem}
+  .skill p{margin:0;color:#3d3a33;font-size:.95rem}
+  .timeline{list-style:none;padding:0;margin:0}
+  .timeline li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .timeline b{display:block}
+  .timeline span{color:var(--muted);font-size:.95rem}
+  footer{padding:56px 0 80px;border-top:1px solid var(--line)}
+  .cta a{display:inline-block;margin:8px 12px 0 0;padding:10px 18px;border-radius:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600}
+  .cta a.ghost{background:transparent;color:var(--ink);border:1px solid var(--ink)}
+  @media (max-width:640px){nav a{margin-left:12px;font-size:.85rem}.case{padding:22px}.timeline li{grid-template-columns:1fr;gap:2px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#">Silvio Bernardino</a>
+    <nav aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#competencias">Competências</a>
+      <a href="#formacao">Formação</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+  <div class="wrap hero">
+    <p class="eyebrow">UX Designer · Pesquisador · Professor</p>
+    <h1>Design que começa <em>ouvindo as pessoas</em>.</h1>
+    <p class="lead">Sou mestre em Design pela UFCG, professor de Design na UFRN e doutorando na UFPB. Faço pesquisa com usuários, testes de usabilidade e protótipos, e transformo os achados em produtos digitais. Boa parte do meu trabalho é com acessibilidade para pessoas com deficiência visual e com educação.</p>
+    <ul class="chips" aria-label="Áreas de atuação">
+      <li>Pesquisa com usuários</li><li>Usabilidade</li><li>Acessibilidade</li>
+      <li>Jornada do usuário</li><li>Prototipagem no Figma</li><li>CRM</li>
+      <li>Metodologias ágeis</li><li>Ética em pesquisa / LGPD</li>
+    </ul>
+  </div>
+
+  <section id="projetos">
+    <div class="wrap">
+      <h2>Projetos</h2>
+      <p class="sub">Estudos de caso: contexto, o que fiz e onde o projeto está hoje.</p>
+
+      <article class="case">
+        <header><h3>Moodle para estudantes com deficiência visual</h3><span class="tag">Pesquisa de UX</span></header>
+        <p class="meta">Dissertação de Mestrado em Design · UFCG · 2024</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>Ambientes virtuais de aprendizagem raramente são pensados para quem usa leitor de tela. Investiguei como estudantes com deficiência visual interagem com o Moodle.</p></div>
+          <div><h4>O que fiz</h4><p>Pesquisa com usuários e avaliação de usabilidade da plataforma, com a ISO 9241-171 (acessibilidade de software) como referência.</p></div>
+          <div><h4>Resultado</h4><p>Dissertação defendida em 2024. O recorte está virando artigo para a Revista de Design, Tecnologia e Sociedade (UnB).</p></div>
+        </div>
+        <ul class="methods"><li>Pesquisa com usuários</li><li>Avaliação de usabilidade</li><li>ISO 9241-171</li><li>Acessibilidade</li></ul>
+      </article>
+
+      <article class="case">
+        <header><h3>Violão Acessível</h3><span class="tag">UX · Produto · Acessibilidade</span></header>
+        <p class="meta">App web instalável · Extensão UFPB</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>O curso de iniciação ao violão para pessoas cegas da extensão da UFPB funcionava dentro do Moodle, que é pesado para quem navega com leitor de tela.</p></div>
+          <div><h4>O que fiz</h4><p>Transformei o curso em um app web instalável (PWA) pensado para leitores de tela, com os tutoriais em vídeo do curso. Também fiz a identidade visual, que inclui a palavra "violão" em braille.</p></div>
+          <div><h4>Status</h4><p>No ar e em teste com um aluno cego. O retorno dele orienta as próximas versões.</p></div>
+        </div>
+        <ul class="methods"><li>Design para leitores de tela</li><li>Teste com usuário</li><li>PWA</li><li>Identidade visual</li></ul>
+        <p class="links"><a href="https://tourmaline-narwhal-8d28f3.netlify.app">Abrir o app →</a></p>
+      </article>
+
+      <article class="case">
+        <header><h3>CRM Master</h3><span class="tag">CRM · Jornada · UX/UI</span></header>
+        <p class="meta">Sistema de onboarding de franqueados · Lavanderia 60 Minutos / Ikli</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>A equipe de onboarding acompanhava a abertura de lojas em várias ferramentas. Um primeiro protótipo em Bubble.io tinha sido abandonado.</p></div>
+          <div><h4>O que fiz</h4><p>Mapeei com a equipe a jornada do franqueado (marketing inaugural, onboarding, implantação da loja, mentoria). Usei Bitrix24 e Construpoint como referência e desenhei as telas antes do código.</p></div>
+          <div><h4>Decisões</h4><ul><li>Pipeline por etapas, personalizável</li><li>Funil comercial que pode ser ligado e desligado</li><li>Checklists por loja e cronograma de obra</li><li>Usuários de teste por setor</li></ul></div>
+        </div>
+        <ul class="methods"><li>Mapeamento de jornada</li><li>Entrevistas com stakeholders</li><li>Análise de referências</li><li>Prototipagem</li><li>React</li><li>Firebase Firestore</li></ul>
+      </article>
+
+      <article class="case">
+        <header><h3>Bardo</h3><span class="tag">Produto · Gestão ágil</span></header>
+        <p class="meta">Sistema tutor inteligente para acordes de violão · Design Digital, UFRN · 2026</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>Desenhei a disciplina Design Digital da UFRN em torno de um produto real: um tutor inteligente para aprender acordes de violão.</p></div>
+          <div><h4>O que fiz</h4><p>Coordeno 30 alunos em dois turnos num modelo de fábrica de software. São quatro equipes por função, e o backlog no Trello faz a ponte entre manhã e tarde. O desenvolvimento é assistido por IA, com banco em Firebase.</p></div>
+          <div><h4>Próximo passo</h4><p>Testes de usabilidade do protótipo com usuários, a submeter ao CEP/UFRN.</p></div>
+        </div>
+        <ul class="methods"><li>Gestão ágil</li><li>Backlog / Trello</li><li>Equipes multidisciplinares</li><li>Teste de usabilidade</li></ul>
+      </article>
+
+      <article class="case">
+        <header><h3>Combim</h3><span class="tag">Pesquisa · Ética</span></header>
+        <p class="meta">App de finanças compartilhadas · Bacharelado em Design, UFRN</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>Pesquisa sobre o design digital como mediador de finanças compartilhadas, com abordagem centrada no humano e no comportamento.</p></div>
+          <div><h4>O que fiz</h4><p>Sou o pesquisador responsável. Desenhei o protocolo de testes de usabilidade com 20 participantes no Laboratório LEXUS e o submeti ao Comitê de Ética (CEP/UFRN).</p></div>
+          <div><h4>Por que importa</h4><p>Pesquisa com pessoas exige consentimento informado e proteção de dados. O protocolo trata disso desde o início.</p></div>
+        </div>
+        <ul class="methods"><li>Protocolo de pesquisa</li><li>Teste de usabilidade</li><li>CEP</li><li>LGPD</li></ul>
+      </article>
+
+      <article class="case">
+        <header><h3>Hub de ferramentas musicais</h3><span class="tag">Pesquisa · Educação</span></header>
+        <p class="meta">Doutorado · UFPB</p>
+        <div class="grid">
+          <div><h4>Contexto</h4><p>Professores de artes têm pouca formação tecnológica. Na pesquisa de doutorado, estou criando um hub de ferramentas digitais para usar na formação desses professores.</p></div>
+          <div><h4>O que estou fazendo</h4><p>Uma das ferramentas é um player de percussão com ritmos brasileiros: cada instrumento numa faixa, com mixer de volume e controle de andamento.</p></div>
+          <div><h4>Status</h4><p>Em desenvolvimento. Por enquanto, o foco é só música.</p></div>
+        </div>
+        <ul class="methods"><li>Pesquisa em educação</li><li>Prototipagem</li><li>Áudio</li></ul>
+      </article>
+    </div>
+  </section>
+
+  <section id="competencias">
+    <div class="wrap">
+      <h2>Competências</h2>
+      <p class="sub">O que eu faço e onde isso aparece nos projetos.</p>
+      <div class="skills">
+        <div class="skill"><h3>Pesquisa de UX e usabilidade</h3><p>Entrevistas, observação, testes e análise de dados. <i>Dissertação, Combim, Violão Acessível.</i></p></div>
+        <div class="skill"><h3>Jornadas, wireframes e protótipos</h3><p>Figma, mapeamento de jornada e prototipagem de telas. <i>CRM Master, Bardo.</i></p></div>
+        <div class="skill"><h3>CRM, vendas e marketing</h3><p>Pipeline, funil comercial e onboarding de franqueados. <i>CRM Master.</i></p></div>
+        <div class="skill"><h3>Colaboração com devs</h3><p>HTML, CSS, React, Firebase e publicação na web. <i>Violão Acessível, CRM Master, Bardo.</i></p></div>
+        <div class="skill"><h3>Metodologias ágeis</h3><p>Backlog, equipes por função e entregas contínuas. Leciono Gestão Ágil de Projetos.</p></div>
+        <div class="skill"><h3>Ética e LGPD</h3><p>Protocolos para o CEP, consentimento e cuidado com dados de participantes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="formacao">
+    <div class="wrap">
+      <h2>Formação</h2>
+      <ul class="timeline">
+        <li><b>Atual</b><div><b>Doutorado em Música</b><span>UFPB · grupo TEDUM</span></div></li>
+        <li><b>2026</b><div><b>Especialização em Arte e Cultura Popular Brasileira</b><span>Unicorp</span></div></li>
+        <li><b>2025</b><div><b>Licenciatura em Música</b><span>UFPB</span></div></li>
+        <li><b>2024</b><div><b>Mestrado em Design</b><span>UFCG · interação de estudantes com deficiência visual com o Moodle</span></div></li>
+        <li><b>2016</b><div><b>Tecnólogo em Design Gráfico</b><span>IFPB</span></div></li>
+      </ul>
+      <p style="margin-top:24px">Professor de Design na UFRN, com disciplinas de Design Digital, Ergonomia Informacional e Desenho e Imagem Digital, além de orientação de TCCs.</p>
+    </div>
+  </section>
+</main>
+
+<footer id="contato">
+  <div class="wrap">
+    <h2>Vamos conversar?</h2>
+    <p class="sub">Currículo completo, publicações e projetos no Lattes.</p>
+    <p class="cta">
+      <a href="http://lattes.cnpq.br/9385327162802107">Currículo Lattes</a>
+      <a class="ghost" href="https://github.com/SilvioBernardino">GitHub</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
